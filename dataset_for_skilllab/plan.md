@@ -1,0 +1,3 @@
+- comment + spam or not dataset
+- comment + video title + spam or not dataset
+- comment + video title + spam or not dataset --- dual input distilbert
